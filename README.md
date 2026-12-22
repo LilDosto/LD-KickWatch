@@ -11,7 +11,7 @@
 [![Stack](https://img.shields.io/badge/Stack-Tauri%20v2%20%7C%20Rust%20%7C%20React%2018-orange?style=for-the-badge)](https://v2.tauri.app)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20x64-0078D6?style=for-the-badge)](https://github.com/LilDosto/LD-KickWatch/releases/latest)
 
-[🇹🇷 Türkçe](#-türkçe) • [🇬🇧 English](#-english) • [📦 Releases](https://github.com/LilDosto/LD-KickWatch/releases/latest)
+[🇹🇷 Türkçe](#-türkçe) • [🇬🇧 English](#-english) • [🌐 Website](https://ttmadethat.shop/static/ld-kickwatch-landing/) • [📦 Releases](https://github.com/LilDosto/LD-KickWatch/releases/latest)
 
 </div>
 
