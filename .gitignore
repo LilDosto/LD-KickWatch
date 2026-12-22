@@ -10,6 +10,7 @@ x86/
 bld/
 [Ll]og/
 [Ll]ogs/
+*.log
 
 ## Visual Studio / Rider / VS Code
 .vs/
@@ -27,6 +28,42 @@ bld/
 *.dmp
 *.pdb
 *.xml
-publish_small/
+*.dll
 
+publish_small/
 publish/
+
+## Node / Vite / Web
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+## Tauri / Rust
+src-tauri/target/
+.cargo/
+releases/
+
+## Security, Server Deploy & Local Scripts (NEVER commit)
+deploy/
+android/
+__pycache__/
+*.pyc
+*.ppk
+bağlan.bat
+*baglan*.bat
+ba*lan.bat
+publish.ps1
+publish.bat
+release.ps1
+.keys/
+*.key
+*.pem
+*.pfx
+*.p12
+*.sig
+.env
+.env.*
+!.env.example
+secrets.*
+config.local.*

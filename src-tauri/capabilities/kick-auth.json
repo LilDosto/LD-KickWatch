@@ -1,0 +1,7 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "kick-auth",
+  "description": "Kick login window: remote page gets no Tauri IPC access, only its own webview",
+  "windows": ["kick-auth"],
+  "permissions": ["core:default"]
+}
