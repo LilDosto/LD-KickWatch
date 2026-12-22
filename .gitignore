@@ -41,6 +41,7 @@ dist-ssr/
 
 ## Tauri / Rust
 src-tauri/target/
+src-tauri/gen/schemas/
 .cargo/
 releases/
 
