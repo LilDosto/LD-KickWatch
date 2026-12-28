@@ -102,3 +102,9 @@ npm run tauri build    # Build Windows production installers (.exe / .msi)
 ## 📄 Lisans / License
 
 Bu proje [MIT Lisansı](./LICENSE) altında lisanslanmıştır. • Licensed under the [MIT License](./LICENSE).
+
+---
+
+## Other Projects by LilDosto
+
+- **[Velavox](https://github.com/LilDosto/Velavox)** — Lightweight, end-to-end encrypted desktop voice, video & chat app built with Rust + Tauri v2 (Zero Electron, 60 FPS screen share, Double Ratchet v3 & OpenMLS). [Website](https://ttmadethat.shop/velavox/) · [Releases](https://github.com/LilDosto/Velavox/releases/latest)
